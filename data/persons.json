@@ -5768,6 +5768,7 @@
    ],
    "surnames": [
     "Kainer",
+    "Kajner",
     "Plattner"
    ],
    "born": null,
@@ -7638,6 +7639,7 @@
     }
    ],
    "surnames": [
+    "Schlanger",
     "Schlenger",
     "Steinbach"
    ],
@@ -9772,6 +9774,7 @@
    ],
    "surnames": [
     "Grunberger",
+    "Grünberger",
     "Kleinman"
    ],
    "born": null,
@@ -14788,6 +14791,7 @@
     }
    ],
    "surnames": [
+    "Rewitz",
     "Rowitz"
    ],
    "born": null,
@@ -27639,6 +27643,9 @@
    ],
    "surnames": [
     "Kainer",
+    "Kajner",
+    "Keiner",
+    "Kliner",
     "Licht",
     "Plattner"
    ],
@@ -31223,7 +31230,8 @@
     }
    ],
    "surnames": [
-    "Lobel"
+    "Lobel",
+    "Löbel"
    ],
    "born": null,
    "died": {
@@ -38064,6 +38072,8 @@
    ],
    "surnames": [
     "Kainer",
+    "Kajner",
+    "Keiner",
     "Plattner",
     "Silberman"
    ],
@@ -41216,6 +41226,7 @@
     }
    ],
    "surnames": [
+    "Pancer",
     "Panzer"
    ],
    "born": null,
@@ -41372,6 +41383,7 @@
    "surnames": [
     "Luft",
     "Orner",
+    "Pancer",
     "Panzer"
    ],
    "born": null,
@@ -42084,7 +42096,8 @@
    "surnames": [
     "Rauch",
     "Towel",
-    "Zanger"
+    "Zanger",
+    "Zanker"
    ],
    "born": null,
    "died": null,
@@ -46976,6 +46989,7 @@
    ],
    "surnames": [
     "Korrenik",
+    "Korzenik",
     "Korzennik"
    ],
    "born": null,
@@ -47792,7 +47806,8 @@
    ],
    "surnames": [
     "Bodner",
-    "Towel"
+    "Towel",
+    "Töwel"
    ],
    "born": null,
    "died": null,
@@ -49495,6 +49510,7 @@
     }
    ],
    "surnames": [
+    "Schlanger",
     "Schlenger"
    ],
    "born": null,
@@ -51735,6 +51751,7 @@
     }
    ],
    "surnames": [
+    "Neiman",
     "Neuman",
     "Trynciner"
    ],
@@ -53003,6 +53020,7 @@
     }
    ],
    "surnames": [
+    "Schlanger",
     "Schlenger"
    ],
    "born": {
@@ -53172,6 +53190,7 @@
     }
    ],
    "surnames": [
+    "Schlanger",
     "Schlenger"
    ],
    "born": null,
@@ -85773,6 +85792,7 @@
     }
    ],
    "surnames": [
+    "Schlanger",
     "Schlenger"
    ],
    "born": {
@@ -86636,6 +86656,7 @@
    ],
    "surnames": [
     "Fenechel",
+    "Fenichel",
     "Roth"
    ],
    "born": {
@@ -87446,8 +87467,10 @@
    ],
    "surnames": [
     "Lobel",
+    "Schlanger",
     "Schlenger",
-    "Verziger"
+    "Verziger",
+    "Virziger"
    ],
    "born": null,
    "died": null,
@@ -87556,6 +87579,7 @@
     }
    ],
    "surnames": [
+    "Schlanger",
     "Schlenger",
     "Verziger"
    ],
@@ -91562,6 +91586,7 @@
     }
    ],
    "surnames": [
+    "Neubard",
     "Neubart",
     "Schindel"
    ],
@@ -97288,6 +97313,7 @@
    "surnames": [
     "Blatt",
     "Gewirtz",
+    "Gewurtz",
     "Weg"
    ],
    "born": null,
@@ -99934,6 +99960,7 @@
     }
    ],
    "surnames": [
+    "Schlanger",
     "Schlenger"
    ],
    "born": {
@@ -110366,7 +110393,8 @@
     }
    ],
    "surnames": [
-    "Schonwetter"
+    "Schonwetter",
+    "Schönwetter"
    ],
    "born": null,
    "died": null,
@@ -122872,6 +122900,8 @@
    "surnames": [
     "Braunheim",
     "Leiman",
+    "Lejman",
+    "Nechemie",
     "Nechemje"
    ],
    "born": null,
@@ -143994,6 +144024,7 @@
     }
    ],
    "surnames": [
+    "Schneier",
     "Schneyer"
    ],
    "born": {
@@ -149058,6 +149089,7 @@
    ],
    "surnames": [
     "Bergman",
+    "Nechemie",
     "Nechemje"
    ],
    "born": null,
@@ -151815,7 +151847,8 @@
    ],
    "surnames": [
     "Kirsch",
-    "Zahler"
+    "Zahler",
+    "Zohler"
    ],
    "born": null,
    "died": null,
@@ -152126,7 +152159,8 @@
    ],
    "surnames": [
     "Kornfeld",
-    "Zahler"
+    "Zahler",
+    "Zohler"
    ],
    "born": null,
    "died": null,
@@ -157906,7 +157940,8 @@
    ],
    "surnames": [
     "Kornfeld",
-    "Kostenbaum"
+    "Kostenbaum",
+    "Köstenbaum"
    ],
    "born": null,
    "died": {
@@ -160004,7 +160039,8 @@
     }
    ],
    "surnames": [
-    "Gewirtz"
+    "Gewirtz",
+    "Gewurtz"
    ],
    "born": null,
    "died": {
@@ -165087,6 +165123,7 @@
    "surnames": [
     "Birnbaum",
     "Kainer",
+    "Kajner",
     "Plattner"
    ],
    "born": null,
@@ -167984,6 +168021,7 @@
     }
    ],
    "surnames": [
+    "Podhorcer",
     "Podhorzer"
    ],
    "born": null,
@@ -170219,7 +170257,8 @@
     }
    ],
    "surnames": [
-    "Liebschutz"
+    "Liebschutz",
+    "Liebschütz"
    ],
    "born": null,
    "died": null,
@@ -178860,7 +178899,8 @@
    ],
    "surnames": [
     "Salamon",
-    "Schonwetter"
+    "Schonwetter",
+    "Schönwetter"
    ],
    "born": null,
    "died": {
@@ -185632,7 +185672,8 @@
     }
    ],
    "surnames": [
-    "Schachter"
+    "Schachter",
+    "Schächter"
    ],
    "born": null,
    "died": null,
@@ -192288,7 +192329,8 @@
    "surnames": [
     "Finder",
     "Scheinbach",
-    "Schonbach"
+    "Schonbach",
+    "Schönbach"
    ],
    "born": null,
    "died": null,
@@ -192532,7 +192574,8 @@
     }
    ],
    "surnames": [
-    "Grunspan"
+    "Grunspan",
+    "Grünspan"
    ],
    "born": null,
    "died": null,
@@ -199057,6 +199100,7 @@
     }
    ],
    "surnames": [
+    "Podhorcer",
     "Podhorzer"
    ],
    "born": null,
@@ -202401,6 +202445,7 @@
     }
    ],
    "surnames": [
+    "Pancer",
     "Panzer"
    ],
    "born": null,
