@@ -4846,7 +4846,7 @@
    {
     "role": "MGM",
     "person_id": "P0300",
-    "display": "Hene Luft, married name Licht",
+    "display": "Hene Luft, married name Orner",
     "role_label": "Mother's mother",
     "written_as": null,
     "linked_inline": true
@@ -5019,7 +5019,7 @@
     "person_id": "P0308",
     "display": "Hene Bakon, married name Abrahamowicz",
     "role_label": "Mother",
-    "written_as": null,
+    "written_as": "Hene née Freiberger",
     "linked_inline": true
    },
    {
@@ -7121,7 +7121,7 @@
    {
     "role": "Mother",
     "person_id": "P0300",
-    "display": "Hene Luft, married name Licht",
+    "display": "Hene Luft, married name Orner",
     "role_label": "Mother",
     "written_as": "Hencie née Luft",
     "linked_inline": true
@@ -7182,7 +7182,7 @@
    {
     "role": "Mother",
     "person_id": "P0300",
-    "display": "Hene Luft, married name Licht",
+    "display": "Hene Luft, married name Orner",
     "role_label": "Mother",
     "written_as": "Hencie née Luft",
     "linked_inline": true
@@ -10292,7 +10292,7 @@
    {
     "role": "MGM",
     "person_id": "P0300",
-    "display": "Hene Luft, married name Licht",
+    "display": "Hene Luft, married name Orner",
     "role_label": "Mother's mother",
     "written_as": null,
     "linked_inline": true
@@ -12562,7 +12562,7 @@
     "person_id": "P0308",
     "display": "Hene Bakon, married name Abrahamowicz",
     "role_label": "Mother",
-    "written_as": null,
+    "written_as": "Hene née Freiberger",
     "linked_inline": true
    },
    {
@@ -22923,9 +22923,9 @@
    {
     "role": "MGM",
     "person_id": "P0300",
-    "display": "Hene Luft, married name Licht",
+    "display": "Hene Luft, married name Orner",
     "role_label": "Mother's mother",
-    "written_as": null,
+    "written_as": "Hene née Licht",
     "linked_inline": true
    },
    {
@@ -25529,7 +25529,7 @@
     "person_id": "P0308",
     "display": "Hene Bakon, married name Abrahamowicz",
     "role_label": "Mother",
-    "written_as": null,
+    "written_as": "Hene née Freiberger",
     "linked_inline": true
    },
    {
@@ -29052,9 +29052,9 @@
    {
     "role": "MGM",
     "person_id": "P0300",
-    "display": "Hene Luft, married name Licht",
+    "display": "Hene Luft, married name Orner",
     "role_label": "Mother's mother",
-    "written_as": null,
+    "written_as": "Hene née Licht",
     "linked_inline": true
    },
    {
@@ -31808,9 +31808,9 @@
    {
     "role": "MGM",
     "person_id": "P0300",
-    "display": "Hene Luft, married name Licht",
+    "display": "Hene Luft, married name Orner",
     "role_label": "Mother's mother",
-    "written_as": "Hene née Luft",
+    "written_as": null,
     "linked_inline": true
    },
    {
@@ -35583,9 +35583,9 @@
    {
     "role": "MGM",
     "person_id": "P0300",
-    "display": "Hene Luft, married name Licht",
+    "display": "Hene Luft, married name Orner",
     "role_label": "Mother's mother",
-    "written_as": "Hene née Luft",
+    "written_as": null,
     "linked_inline": true
    },
    {
@@ -35755,7 +35755,7 @@
     "person_id": "P0308",
     "display": "Hene Bakon, married name Abrahamowicz",
     "role_label": "Mother",
-    "written_as": null,
+    "written_as": "Hene née Freiberger",
     "linked_inline": true
    },
    {
@@ -38799,9 +38799,9 @@
    {
     "role": "MGM",
     "person_id": "P0300",
-    "display": "Hene Luft, married name Licht",
+    "display": "Hene Luft, married name Orner",
     "role_label": "Mother's mother",
-    "written_as": "Hene née Luft",
+    "written_as": null,
     "linked_inline": true
    },
    {
@@ -72020,7 +72020,7 @@
     "person_id": "P0308",
     "display": "Hene Bakon, married name Abrahamowicz",
     "role_label": "Mother of the deceased",
-    "written_as": null,
+    "written_as": "Hene née Freiberger",
     "linked_inline": true
    }
   ],
@@ -73204,7 +73204,7 @@
     "person_id": "P0308",
     "display": "Hene Bakon, married name Abrahamowicz",
     "role_label": "Mother of the deceased",
-    "written_as": "Hene Bakon",
+    "written_as": null,
     "linked_inline": true
    }
   ],
@@ -92976,7 +92976,7 @@
    {
     "role": "BM",
     "person_id": "P0300",
-    "display": "Hene Luft, married name Licht",
+    "display": "Hene Luft, married name Orner",
     "role_label": "Bride's mother",
     "written_as": "Hannah née Licht",
     "linked_inline": true
@@ -93510,7 +93510,7 @@
     "person_id": "P1962",
     "display": "Sarah Poper, married name Silberberg",
     "role_label": "Groom's mother",
-    "written_as": "Sarah née Poper",
+    "written_as": null,
     "linked_inline": true
    },
    {
@@ -101342,9 +101342,9 @@
    {
     "role": "BM",
     "person_id": "P0300",
-    "display": "Hene Luft, married name Licht",
+    "display": "Hene Luft, married name Orner",
     "role_label": "Bride's mother",
-    "written_as": "Hene née Luft",
+    "written_as": null,
     "linked_inline": true
    },
    {
